@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dashboard pengurus Kemenag OSPAI Pondok Pesantren Al-Ihsan.">
+  <meta name="theme-color" content="#123f32">
+  <title>Dashboard Pengurus | Kemenag OSPAI</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="login-visual" aria-label="Pondok Pesantren Al-Ihsan">
+      <img src="assets/images/pondok-al-ihsan.webp" alt="Bangunan dan papan nama Pondok Pesantren Al-Ihsan">
+      <div class="login-visual-overlay"></div>
+      <a class="login-brand" href="index.html"><span class="brand-mark">K<span>+</span></span><span class="brand-copy"><strong>KEMENAG OSPAI</strong><small>Pondok Pesantren Al-Ihsan</small></span></a>
+      <div class="login-visual-copy">
+        <span class="section-kicker light-kicker">RUANG KERJA DIGITAL</span>
+        <h1>Satu ruang untuk<br><em>mengelola khidmah.</em></h1>
+        <p>Pusat administrasi, agenda, dokumentasi, dan arsip Divisi Kementerian Keagamaan OSPAI.</p>
+      </div>
+      <div class="login-image-caption"><span>⌂</span> Pondok Pesantren Al-Ihsan</div>
+    </section>
+
+    <section class="login-panel">
+      <div class="login-panel-top"><a class="back-home" href="index.html">← Kembali ke beranda</a><span class="login-version">V1.1 · PROTOTIPE</span></div>
+      <div class="login-form-wrap">
+        <div class="login-emblem">K<span>+</span></div>
+        <span class="section-kicker">DASHBOARD PENGURUS</span>
+        <h2>Selamat datang.</h2>
+        <p class="login-subtitle">Masuk ke ruang pengelolaan Kemenag OSPAI.</p>
+
+        <form id="login-form" novalidate>
+          <label for="username">ID Pengguna</label>
+          <input id="username" name="username" type="text" autocomplete="username" placeholder="Masukkan ID pengguna" required>
+          <label for="password">Kata Sandi</label>
+          <div class="password-field"><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required><button class="password-toggle" type="button" aria-label="Tampilkan kata sandi" aria-pressed="false">Lihat</button></div>
+          <button class="button button-primary login-submit" type="submit">Masuk ke Dashboard <span aria-hidden="true">→</span></button>
+          <p class="login-feedback" id="login-feedback" role="status" aria-live="polite">Antarmuka login V1.0. Autentikasi belum diaktifkan karena backend belum terhubung.</p>
+        </form>
+        <div class="login-security-note"><span aria-hidden="true">▣</span><p>Akun pengurus akan diverifikasi melalui sistem autentikasi backend. Jangan memasukkan kata sandi penting ke prototipe ini.</p></div>
+      </div>
+      <div class="login-panel-footer">© <span id="login-year">2026</span> Kemenag OSPAI Al-Ihsan</div>
+    </section>
+  </main>
+</body>
+</html>

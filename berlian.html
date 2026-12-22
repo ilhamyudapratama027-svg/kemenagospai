@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Halaman khusus BERLIAN 2027, jadwal imam Tarawih, dan informasi sertifikat Kemenag OSPAI.">
+  <meta name="theme-color" content="#123f32">
+  <title>BERLIAN 2027 | Kemenag OSPAI</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner"><span>Organisasi Santri Pondok Pesantren Al-Ihsan</span><span class="topbar-note"><span class="status-dot"></span> Program Unggulan Kemenag OSPAI</span></div></div>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark">K<span>+</span></span><span class="brand-copy"><strong>KEMENAG OSPAI</strong><small>Pondok Pesantren Al-Ihsan</small></span></a><a class="nav-dashboard" href="index.html#agenda">← Kembali ke agenda</a></div></header>
+  <main>
+    <section class="berlian-page-hero"><div class="container berlian-page-hero-inner"><span class="section-kicker light-kicker">PROGRAM UNGGULAN KEMENAG</span><h1>BERLIAN <em>2027</em></h1><p>Pengelolaan jadwal imam Tarawih dan informasi administrasi kegiatan BERLIAN.</p><div class="berlian-period"><span>PERIODE PELAKSANAAN</span><strong>10 Februari – 3 Maret 2027</strong><small>22 hari kalender</small></div></div></section>
+    <section class="section berlian-schedule-section"><div class="container">
+      <div class="section-heading split-heading"><div><span class="section-kicker">PENGATURAN PETUGAS</span><h2>Jadwal Imam <em>Tarawih.</em></h2></div><p>Isi nama imam pada setiap tanggal. Jadwal yang disimpan akan tetap tersedia di browser perangkat ini sampai backend website diaktifkan.</p></div>
+      <div class="schedule-summary"><div><span class="summary-number" id="imam-filled-count">0</span><span><strong>Jadwal terisi</strong><small>dari 22 tanggal</small></span></div><div><span class="summary-number" id="imam-empty-count">22</span><span><strong>Belum terisi</strong><small>menunggu penetapan</small></span></div><div class="schedule-actions"><button type="button" class="button button-outline button-small" id="download-imam-csv">Unduh CSV ↓</button><button type="button" class="button button-outline button-small" id="print-imam-schedule">Cetak jadwal</button><button type="button" class="button button-primary button-small" id="save-imam-schedule">Simpan jadwal <span>✓</span></button></div></div>
+      <div class="schedule-table-wrap"><table class="schedule-table"><thead><tr><th>No.</th><th>Tanggal</th><th>Hari</th><th>Nama Imam</th><th>Status</th></tr></thead><tbody id="imam-schedule-body"></tbody></table></div>
+      <p class="form-note schedule-note">Catatan: jadwal ini berisi slot tanggal sesuai rentang BERLIAN yang diberikan. Nama imam dan waktu pelaksanaan belum diisi karena belum ada data penugasan. Penyimpanan pada V1.1 bersifat lokal dan belum dibagikan ke perangkat lain.</p>
+    </div></section>
+    <section class="section certificate-section"><div class="container certificate-card"><div class="certificate-icon">▤</div><div class="certificate-copy"><span class="section-kicker">DOKUMEN PESERTA</span><h2>E-Sertifikat <em>BERLIAN.</em></h2><p>Area penyimpanan sertifikat disiapkan sebagai modul berikutnya. Unggah, pencarian penerima, dan unduh sertifikat akan diaktifkan setelah penyimpanan file dan hak akses pengurus terhubung ke backend.</p><span class="restricted-label">Upload sertifikat belum diaktifkan pada V1.1</span></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© <span id="current-year">2027</span> Kemenag OSPAI Al-Ihsan</span><span>BERLIAN 2027 · Divisi Kementerian Keagamaan</span></div></footer>
+  <div class="toast" id="site-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
